@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>the learner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- content will load styles and JS -->
+  <header>
+    <div class="brand">
+      <div class="logo">TL</div>
+      <div>
+        <h1>the learner</h1>
+        <div class="small">Publish & showcase your books</div>
+      </div>
+    </div>
+    <nav>
+      <input class="search" id="search" placeholder="Search books, authors..." />
+      <div class="controls">
+        <button id="btn-login">Login</button>
+        <button id="btn-register">Register</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="left">
+        <h2>Publish your books — clean, simple, beautiful.</h2>
+        <p>Create an account to add, edit, and publish your books. Visitors can browse and follow your work.</p>
+      </div>
+      <div style="width:320px">
+        <div class="small muted">Logged in as</div>
+        <div id="user-display" class="muted">Not signed in</div>
+        <div style="margin-top:8px"><button id="btn-logout" style="display:none">Logout</button></div>
+      </div>
+    </section>
+
+    <section class="books-grid" id="books-grid" aria-live="polite"></section>
+
+    <div style="margin-top:14px; display:flex; gap:8px; align-items:center;">
+      <div class="muted small">Tip: click the book title or the source links to open them in a new tab.</div>
+    </div>
+  </main>
+
+  <footer>
+    Made with ❤️ — the learner • Demo registration/login (no server used)<br>
+    <strong>Web development by Saicharitha Pidishetti</strong>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

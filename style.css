@@ -1,0 +1,29 @@
+/* same CSS from earlier */
+:root{
+  --bg:#f4f7fb; --card:#ffffff; --accent:#2563eb; --muted:#6b7280;
+  --glass: rgba(255,255,255,0.6);
+}
+*{box-sizing:border-box;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+body{margin:0;background:linear-gradient(180deg,var(--bg),#eef3ff);min-height:100vh;color:#111;}
+header{background:linear-gradient(90deg, rgba(37,99,235,0.95), rgba(79,70,229,0.9));color:white;padding:18px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;border-radius:10px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:700}
+h1{margin:0;font-size:20px;letter-spacing:0.4px}
+nav{display:flex;gap:10px;align-items:center}
+button{background:transparent;border:1px solid rgba(255,255,255,0.18);color:white;padding:8px 12px;border-radius:8px;cursor:pointer}
+main{max-width:1100px;margin:28px auto;padding:0 18px;}
+.hero{display:flex;gap:24px;align-items:center;padding:22px;background:var(--glass);backdrop-filter: blur(6px);border-radius:12px;border:1px solid rgba(0,0,0,0.04)}
+.hero .left{flex:1}
+.hero h2{margin:0 0 8px 0;font-size:22px}
+.hero p{margin:0;color:var(--muted)}
+.controls{display:flex;gap:8px;align-items:center;margin-left:auto}
+.search{padding:10px 12px;border-radius:10px;border:1px solid #d1d5db;background:white;min-width:220px}
+.books-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+.card{background:var(--card);border-radius:12px;padding:14px;border:1px solid rgba(0,0,0,0.04);box-shadow:0 6px 18px rgba(16,24,40,0.04);display:flex;gap:12px;align-items:flex-start}
+.cover{width:84px;height:120px;border-radius:6px;background:linear-gradient(180deg,#e2e8f0,#c7d2fe);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12px;padding:8px;text-align:center}
+.meta{flex:1}
+.meta h3{margin:0;font-size:16px}
+.meta p{margin:6px 0;color:var(--muted);font-size:13px}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{padding:6px 8px;border-radius:999px;border:1px solid #e6edf8;background:#f8fafc;font-size:13px;text-decoration:none;color:#0f172a}
+footer{max-width:1100px;margin:22px auto;padding:18px;color:var(--muted);text-align:center}
